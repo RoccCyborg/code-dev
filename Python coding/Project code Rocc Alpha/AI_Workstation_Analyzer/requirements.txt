@@ -1,0 +1,16 @@
+psutil
+py-cpuinfo
+numpy
+torch
+customtkinter
+reportlab
+wmi
+plotly
+matplotlib
+pandas
+onnxruntime
+transformers
+GPUtil
+ollama
+unsloth
+tensorflow

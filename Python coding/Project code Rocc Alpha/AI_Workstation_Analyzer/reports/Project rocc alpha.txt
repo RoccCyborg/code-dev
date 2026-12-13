@@ -1,0 +1,23 @@
+GUI should support these benchmark modes:
+
+Full System Analysis
+
+CPU Only
+
+GPU Only
+
+CPU + GPU
+
+LLM Capability
+
+Fine Tuning
+
+Image Generation
+
+Speech Processing
+
+Video Processing
+
+RAG Workloads
+
+Market Comparison
